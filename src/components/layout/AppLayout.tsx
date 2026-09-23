@@ -17,7 +17,7 @@ const AppLayout: React.FC<{ children: React.ReactNode }> = ({ children }) => {
               rel="noreferrer"
               className="font-semibold text-primary transition-colors hover:text-primary/80"
             >
-              Bakhromdev
+              Dasturchi
             </a>
           </span>
         </div>
